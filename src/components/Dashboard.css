@@ -738,6 +738,11 @@ a:has(sup) {
   color: var(--pe-color-primary-600);
 }
 
+.dashboard-funding {
+  margin-top: 12px;
+  color: var(--pe-color-gray-600);
+}
+
 /* ============ Responsive ============ */
 @media (max-width: 768px) {
   .title-row-inner {

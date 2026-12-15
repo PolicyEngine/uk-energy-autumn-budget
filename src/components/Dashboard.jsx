@@ -1115,6 +1115,15 @@ export default function Dashboard() {
             </a>
             {" "}(policyengine-uk {provenance.model_version}) · Microcosm UK {provenance.dataset.replace(".h5", "").replace("microcosm_uk_", "")}
           </p>
+          {/* The Nuffield Foundation's shorter acknowledgement, word for word (Guide
+              for grant-holders, July 2025, section 3.4). */}
+          <p className="dashboard-funding">
+            This project has been funded by the Nuffield Foundation, but the views expressed are
+            those of the authors and not necessarily the Foundation. Visit{" "}
+            <a href="https://www.nuffieldfoundation.org/" target="_blank" rel="noopener noreferrer">
+              nuffieldfoundation.org
+            </a>
+          </p>
         </footer>
       </main>
     </div>
